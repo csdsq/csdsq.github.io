@@ -26,23 +26,23 @@ published: true
 
 步道是长方石台阶，并不是现代的水泥台阶，很有古韵感。攀爬起来，立即就感觉远离了市区，挺有氛围感。向上攀爬感觉不到20分钟，就到了老玉皇宫。老玉皇宫内有素面出售，也就是单纯的一碗面加鸡蛋或雪菜等，18元/份。但是因为属于独家经营，感觉态度不是很好，而且观察餐桌上就餐人员的情况，挺多都有剩余。所以这个素面的口味感觉应该不怎么样。
 
-![image](https://blog.hser.ren/assets/20261219151433.png)
+![image](https://blog.hser.ren/assets/20261219-yuhuang-01.jpg)
 
 从老玉皇宫出来之后，沿着对面的山路直行，走不到1个小时吧，就能到达紫来洞。紫来洞是很多小朋友喜欢的地方，里面非常的凉爽。洞的内部空间极大，据介绍可容纳千人。但是洞最里面卫生不是很好，缺少人工设计和维护，要是做些文旅设计，估计会成为挺不错的网红打卡地。洞内顶部另有2处可通外部的孔洞：一处洞口较小，约不足1个平方，倾斜洞壁，感觉下雨天的话，雨水应该会顺着洞壁流下来；但是另一处洞口约3个平方，向下是垂直的洞壁，下面有一潭积水，感觉如果下雨天的话，可能会形成瀑布。所以就特别的想等下次下大雨的时候来看看是否真的会形成瀑布。
 
-![b47492f1bd68b14106ce411527b5e8c3](https://blog.hser.ren/assets/20261219151436.jpg)
+![b47492f1bd68b14106ce411527b5e8c3](https://blog.hser.ren/assets/20261219-yuhuang-02.jpg)
 
-![image](https://blog.hser.ren/assets/20261219151444.png)
+![image](https://blog.hser.ren/assets/20261219-yuhuang-03.jpg)
 
 站在紫来洞外的平台，下方是八卦田、远处是钱塘江，小半个杭州城尽收眼底。
 
-![image](https://blog.hser.ren/assets/20261219151448.png)
+![image](https://blog.hser.ren/assets/20261219-yuhuang-04.jpg)
 
-![image](https://blog.hser.ren/assets/20261219151454.png)
+![image](https://blog.hser.ren/assets/20261219-yuhuang-05.jpg)
 
 紫来洞再继续向上约15分钟就可登顶福星观。
 
-![image](https://blog.hser.ren/assets/20261219151459.png)
+![image](https://blog.hser.ren/assets/20261219-yuhuang-06.jpg)
 
 ‍
 
@@ -52,11 +52,11 @@ published: true
 
 第一次爬完玉皇山之后的下一个周日，中雨，刚好就能去验证一下紫来洞内是否会产生瀑布，然后一早就开车直奔玉皇山。在入口处验证了自己的文旅卡之后，直接通过盘山的道路向上开，只开了大概10分钟左右，就到了紫来洞旁停车场，然后步行不足3分钟就能直接进洞了。因为下雨，又是早上，所以洞内空无一人，黑漆漆。然而洞内的灯光是有人体感应，所以自己快要进进洞的时候，灯就亮了。不过让自己失望的是，顶部的那个孔洞，并没有瀑布形成。大部分的雨滴都是通过孔洞直接落下，而落在地面的雨滴则直接顺着洞壁流下来。
 
-![image](https://blog.hser.ren/assets/20261219151506.png)
+![image](https://blog.hser.ren/assets/20261219-yuhuang-07.jpg)
 
 不过雨天的玉皇山，尤其是台阶上散落的落叶和积水，非常有秋天的感觉。
 
-![image](https://blog.hser.ren/assets/20261219150802.png)
+![image](https://blog.hser.ren/assets/20261219-yuhuang-08.jpg)
 
 ‍
 
