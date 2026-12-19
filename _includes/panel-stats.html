@@ -22,15 +22,16 @@
 <script async src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
 <script>
 (function() {
-  // 安全运行时间
-  var startDate = new Date('{{ site.site_since | default: "2026-04-07" }}');
+  /* 安全运行天数。注意：全站 layout: compress 会把 HTML 压成一行，
+     这里只能用块注释，不能用 // 行注释，否则会把后续代码整段注释掉。 */
+  var startDate = new Date('{{ site.site_since | default: "2026-04-07" }}T00:00:00');
   var now = new Date();
   var diff = now - startDate;
   var days = Math.floor(diff / (1000 * 60 * 60 * 24));
   var el = document.getElementById('site-running-time');
-  if (el) el.textContent = days;
+  if (el) el.textContent = days > 0 ? days : 0;
 
-  // 不算子超时兜底：3秒后还在转圈就显示"--"
+  /* 不蒜子超时兜底：3 秒后还在转圈就显示 "--" */
   setTimeout(function() {
     var pv = document.getElementById('busuanzi_value_site_pv');
     var uv = document.getElementById('busuanzi_value_site_uv');
