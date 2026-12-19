@@ -1,6 +1,12 @@
 ---
 title: 晴雨玉皇山
 date: '2026-12-19 11:01:56'
+categories:
+  - 生活
+tags:
+  - 爬山
+  - 亲子
+  - 杭州
 permalink: /post/qingyu-yuhuang-mountain-1acdjg.html
 layout: post
 published: true
